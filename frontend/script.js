@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://recite-spray-corned.ngrok-free.dev";
 
 // Plant images
 const plantImages = {
