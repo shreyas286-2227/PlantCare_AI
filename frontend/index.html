@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PlantCare AI | Smart Gardening Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">🌿</span>
+            <span>PlantCare<span class="logo-ai"> AI</span></span>
+        </div>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a href="#home" class="nav-link active">⌂ Dashboard</a>
+            <a href="#chat" class="nav-link">✦ AI Assistant</a>
+            <a href="#plants" class="nav-link">♧ Plant Library</a>
+            <a href="#garden" class="nav-link">❀ My Garden</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-plant">🌱</div>
+            <h3>Grow with care.</h3>
+            <p>Small steps today, greener tomorrow.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div>
+                <p class="welcome">WELCOME TO YOUR GREEN SPACE</p>
+                <h1>Good day, Plant Lover! 🌱</h1>
+                <p class="header-subtitle">
+                    Let's make your plants healthier and happier.
+                </p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-icon">🌿</div>
+                <div>
+                    <strong>Plant Enthusiast</strong>
+                    <small>Garden Explorer</small>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <span class="hero-tag">✦ YOUR SMART PLANT COMPANION</span>
+
+                <h2>
+                    A little care<br>
+                    goes a <span>long way.</span>
+                </h2>
+
+                <p>
+                    Discover smarter ways to grow, nurture and
+                    protect your plants with the power of AI.
+                </p>
+
+                <a href="#chat" class="primary-button">
+                    Explore AI Assistant →
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon water">💧</div>
+                <h3>Smart Watering</h3>
+                <p>Know when your plants need water.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon sun">☀️</div>
+                <h3>Sunlight Guide</h3>
+                <p>Find the right light for every plant.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon soil">🌱</div>
+                <h3>Soil & Nutrition</h3>
+                <p>Keep your plants nourished and strong.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon health">🩺</div>
+                <h3>Plant Health</h3>
+                <p>Get help understanding plant problems.</p>
+            </div>
+
+        </section>
+
+
+        <!-- PLANT LIBRARY -->
+        <section id="plants" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">DISCOVER NATURE</span>
+                    <h2>Explore Your Plants</h2>
+                    <p>Find care information for your favourite plants.</p>
+                </div>
+
+                <input
+                    type="text"
+                    id="plantSearch"
+                    placeholder="🔍 Search plants..."
+                >
+            </div>
+
+            <div id="plantList" class="plant-grid">
+                <p>Loading plants...</p>
+            </div>
+
+        </section>
+
+
+        <!-- CHATBOT -->
+        <section id="chat" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">POWERED BY OLLAMA AI</span>
+                    <h2>Meet Your Plant Assistant</h2>
+                    <p>Ask questions and get intelligent plant-care advice.</p>
+                </div>
+                <span class="online-status">● AI Assistant</span>
+            </div>
+
+            <div class="chat-container">
+
+                <div class="chat-top">
+                    <div class="chat-avatar">🌿</div>
+                    <div>
+                        <strong>PlantCare AI</strong>
+                        <small>Here to help your plants thrive</small>
+                    </div>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+
+                    <div class="bot-message">
+                        Hello! Welcome to PlantCare AI. 🌱
+
+                        I can help you with watering, sunlight,
+                        soil, fertilizers and general plant care.
+
+                        What would you like to know today?
+                    </div>
+
+                </div>
+
+                <div class="suggestions">
+                    <button class="suggestion" data-question="How do I care for a rose plant?">🌹 Rose care</button>
+                    <button class="suggestion" data-question="How often should I water a money plant?">💧 Watering</button>
+                    <button class="suggestion" data-question="Which plants grow well indoors?">🪴 Indoor plants</button>
+                </div>
+
+                <div class="chat-input">
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask anything about your plants..."
+                    >
+
+                    <button id="sendButton">Send ➤</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GARDEN -->
+        <section id="garden" class="content-section garden-section">
+
+            <div>
+                <span class="eyebrow">YOUR PERSONAL GREEN SPACE</span>
+                <h2>My Garden</h2>
+                <p>
+                    Your personal garden management features
+                    will be available here.
+                </p>
+            </div>
+
+            <div class="garden-image"></div>
+
+        </section>
+
+
+        <footer>
+            <p>🌿 PlantCare AI — Growing a greener tomorrow with technology.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
