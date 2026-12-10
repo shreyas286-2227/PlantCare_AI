@@ -1,6 +1,7 @@
 
 from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from pathlib import Path
 
@@ -13,6 +14,18 @@ app = FastAPI(
     version="1.0"
 )
 
+# CORS configuration
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+        "https://shreyas286-2227.github.io"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # Request model for chatbot
 class ChatRequest(BaseModel):
@@ -44,7 +57,6 @@ def get_plants():
 # Ask chatbot
 @app.post("/api/chat")
 def chat(request: ChatRequest):
-
     question = request.question.strip()
 
     if not question:
@@ -55,7 +67,6 @@ def chat(request: ChatRequest):
 
     answer = ask_plant_ai(question)
 
-    # Save conversation in MySQL
     try:
         save_chat(question, answer)
     except Exception as error:
